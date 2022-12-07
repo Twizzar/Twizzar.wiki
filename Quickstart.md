@@ -92,7 +92,7 @@ public class Potion
 
 
 ```
-But we only configured the Name. Twizzar provides for all not configured Members a [default behavior](./Default-behavior), for example for a string a [unique]() value will be used and for an Interface a Mock object will be used. For Classes or structs the greatest constructor will be used and all its parameter will be resolved with the default behavior.
+But we only configured the Name. Twizzar provides for all not configured Members a [default behavior](./Default-behavior), for example for a string a unique value will be used and for an Interface a Mock object will be used. For Classes or structs the greatest constructor will be used and all its parameter will be resolved with the default behavior.
 <details>
   <summary>Definition greatest constructor</summary>
     <blockquote>
@@ -105,7 +105,7 @@ For easy configuration the Twizzar UI can be used. To open it use the arrow behi
 ![image](https://user-images.githubusercontent.com/5276871/206156959-e5606dea-096d-4538-9804-428fa1a98364.png)  
 The Twizzar Ui shows all configurable members in the first column, an input field to configure the members in the second column and the type of the member in the third column. To navigate the UI use the arrow Keys and open or close sub member by the Twizzar open/close shortcut (<kbd>Ctrl</kbd> + <kbd>T</kbd>, <kbd>Ctrl</kbd> + <kbd>T</kbd>). To close the UI press <kbd>ESC</kbd>.
 ![image](https://user-images.githubusercontent.com/5276871/206154612-efe200ed-e405-4ba2-b5e9-91298eb6e276.png)
-To configure a [basic type](/Basic-types) a value can be entered:
+To configure a [basic type](./Basic-types) a value can be entered:
 * for string enter the text surrounded by `"` ("Mana Potion")
 * for char enter a character surrounded by `'` ('a')
 * for numeric types simply enter a number (5.6)
