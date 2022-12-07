@@ -92,7 +92,7 @@ public class Potion
 
 
 ```
-But we only configured the Name. Twizzar provides for all not configured Members a [default behavior](/Default-behavior), for example for a string a [unique]() value will be used and for an Interface a Mock object will be used. For Classes or structs the greatest constructor will be used and all its parameter will be resolved with the default behavior.
+But we only configured the Name. Twizzar provides for all not configured Members a [default behavior](./Default-behavior), for example for a string a [unique]() value will be used and for an Interface a Mock object will be used. For Classes or structs the greatest constructor will be used and all its parameter will be resolved with the default behavior.
 <details>
   <summary>Definition greatest constructor</summary>
     <blockquote>
