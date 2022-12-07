@@ -4,7 +4,7 @@
 
 <details>
   <summary>.NET Standard 2.0 Combatibility List</summary>
-  
+
   See also [https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0](https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0)
 
   | .NET implementation        | Version support                               |
@@ -127,6 +127,52 @@ An example project can be found under [examples/PotionDeliveryService](https://g
 
 # Advanced Functionality
 ## Build Many
+If many unique instances are needed of a specific type the `BuildMany(int count)` Method of the `ItemBuilder` can be used to get more than one Instance. It is important to note that for each item a new object is created and configurations set to unique also get resolved with different vales for each item.
 
+```csharp
+// resolves the asked configuration n times:
+var potions = new ItemBuilder<Potion>().BuildMany(5);
+Assert.That(potions, Has.Count.EqualTo(5));
+Assert.That(potions, Is.Unique);
+
+// same can be done with specific custom builder:
+var bluePotions = new BluePotionBuilder().BuildMany(50);
+Assert.That(bluePotions, Has.Count.EqualTo(50));
+Assert.That(bluePotions, Is.Unique);
+```
 
 ## Item Scope
+Consider the following Service:
+```csharp
+public class Consumer{
+  private readonly IEffect _effect;
+
+  public Consumer(IEffect effect){
+    _effect = effect;
+  }
+
+  public void Apply(){
+    _effect.Apply(this);
+  }
+}
+```
+When we now want to validate if the `Apply` method of the `IEffect` interface is called, we need access to the Effect object.
+
+To get access to instances resolved by Twizzar the `ItemScope` can be used. The scope can be used to get dependencies which are resolved and set by the ItemBuilder.
+```csharp
+var (consumer, scope) = new ItemBuilder<Consumer>().BuildWithScope();
+
+consumer.Apply();
+
+Mock<IEffect> effectMock = scope.GetAsMoq(p => p._effect);
+effectMock.Verify(effect => effect.Apply(consumer));
+```
+`GetAsMoq` returns the Mock of the object resolved it is also possible to directly get the instance with `Get`.
+```csharp
+// When BuildWithScope is used a tuple with the built item and the scope is returned.
+var (potion, scope) = new BluePotionBuilder().BuildWithScope();
+
+var potionColor = scope.Get(p => p.Color);
+Assert.That(potionColor, Is.EqualTo(potion.Color));
+```
+It is planned to support other mocking frameworks in the future.
