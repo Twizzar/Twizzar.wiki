@@ -1,6 +1,11 @@
 # Requirements
 * Visual Studio 2022 for Windows
+* .Net Version Combatibil wiht .Net Standard 2.0
 
+<details>
+  <summary>.NET Standard 2.0 Combatibility List</summary>
+
+See also [https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0](https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0)
 .NET implementation | Version support
 -- | --
 .NET and .NET Core | 2.0, 2.1, 2.2, 3.0, 3.1, 5.0, 6.0, 7.0
@@ -11,6 +16,7 @@ Xamarin.Mac | 3.8, 5.16
 Xamarin.Android | 8.0, 10.0
 Universal Windows Platform | 10.0.16299, TBD
 Unity | 2018.1
+</details>
 
 # Installation
 
