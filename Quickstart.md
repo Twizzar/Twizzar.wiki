@@ -33,13 +33,15 @@ After the [installation](#Installation) you can write your first unit test with 
 [Test]
 public void MyFirstTest()
 {
+    // arrange
+
     // Build a potion with Twizzar.
     var potion = new ItemBuilder<Potion>().Build();
 
-    // Act
+    // act
     ... your act code
 
-    // Assert
+    // assert
     ... your arrange code
 }
 ```
