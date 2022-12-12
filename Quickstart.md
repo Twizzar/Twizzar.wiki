@@ -20,7 +20,7 @@
 </details>
 
 # First Steps
-Twizzar consists of 2 nuget packages and one Visual Studio Extension:
+Twizzar consists of two nuget packages and one Visual Studio Extension:
 
 1. **Twizzar API** Contains the methods used in unit tests for building up the test fixture.  
 2. **Twizzar Analyzer** Generates code at compile time which is used by the Twizzar API to provide an easy-to-use selection of the dependencies for configuration.  
