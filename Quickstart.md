@@ -28,7 +28,7 @@ To install the package in your Unit Test Project, use the [Package Manager Conso
 ```Powershell
 NuGet\Install-Package Twizzar.Api -Version 0.22.3
 ```
-Two packages should now be installed in Visual Studio:  
+Two packages should now be installed in Visual Studio:
 
 ![image](https://user-images.githubusercontent.com/5276871/206126506-b6c2d1a9-dfa6-4480-bef3-c2d6ac842430.png)
 
@@ -36,7 +36,8 @@ Two packages should now be installed in Visual Studio:  
 
 ## Extension for Visual Studio
 Download the Extension from the Visual Studio Marketplace: [https://marketplace.visualstudio.com/](https://marketplace.visualstudio.com/).
-The Extension should now be available under the Extension Menu:  
+The Extension should now be available under the Extension Menu:
+
 ![slice1](https://user-images.githubusercontent.com/5276871/206130125-42cad2f8-7d07-4dbf-b10d-aa2f153d233a.png)
 
 # Key Konzepts
