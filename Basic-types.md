@@ -16,10 +16,10 @@ High-precision decimal floating-point | decimal
 
 ## Unique value of basic types
 **Numeric Basic Types**  
-TODO
+The algorithm to determine a new unique number acts on the underlying bit sequence of a certain numeric type. It alters the bit sequence to get a new not before seen number, till the definition space of the type is fully used, then it will start at the beginning.
 
 **string**  
 Uses `Guid.NewGuid().ToString();`.
 
 **char**  
-TODO 
+Uses the same algorithm as the Numeric Basic Types.
