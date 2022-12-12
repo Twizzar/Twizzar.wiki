@@ -29,6 +29,7 @@ To install the package in your Unit Test Project, use the [Package Manager Conso
 NuGet\Install-Package Twizzar.Api -Version 0.22.3
 ```
 Two packages should now be installed in Visual Studio:  
+
 ![image](https://user-images.githubusercontent.com/5276871/206126506-b6c2d1a9-dfa6-4480-bef3-c2d6ac842430.png)
 
 > __Note__ After installing the NuGet packages, we recommend closing all Visual Studio instances and restart them to ensure the Twizzar Analyzer which generates source code is working correctly.
