@@ -34,8 +34,8 @@ Two packages should now be installed in Visual Studio:  
 > __Note__ After installing the NuGet packages, we recommend closing all Visual Studio instances and restart them to ensure the Twizzar Analyzer which generates source code is working correctly.
 
 ## Extension for Visual Studio
-Download the Extension from the Visual Studio Marketplace: [https://marketplace.visualstudio.com/](https://marketplace.visualstudio.com/).   
-The Extension should now be available under the Extension Menu:  
+Download the Extension from the Visual Studio Marketplace: [https://marketplace.visualstudio.com/](https://marketplace.visualstudio.com/).
+The Extension should now be available under the Extension Menu:  
 ![slice1](https://user-images.githubusercontent.com/5276871/206130125-42cad2f8-7d07-4dbf-b10d-aa2f153d233a.png)
 
 # Key Konzepts
