@@ -35,7 +35,7 @@ public void MyFirstTest()
 {
     // arrange
 
-    // Build a potion with Twizzar.
+    // Build a potion, or any other class or interface, with Twizzar.
     var potion = new ItemBuilder<Potion>().Build();
 
     // act
