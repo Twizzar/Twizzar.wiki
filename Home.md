@@ -1,0 +1,1 @@
+Welcome to the Twizzar wiki, Check out the [Quickstart](./Quickstart) or visit our website [https://www.twizzar.com/](https://www.twizzar.com/).
