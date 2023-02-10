@@ -26,7 +26,7 @@ Twizzar consists of two nuget packages and one Visual Studio Extension:
 2. **Twizzar Analyzer** Generates code at compile time which is used by the Twizzar API to provide an easy-to-use selection of the dependencies for configuration.  
 3. **Twizzar VsAddin** Provides a User Interface for easy configuration of the Fixtures.
 
-To run Twizzar, install the VsAddin and add the [Twizzar API](https://www.nuget.org/packages/Twizzar.Api/) nuget packages to each UnitTest project.
+To run Twizzar, install the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=vi-sit.twizzar-vs22) and add the [Twizzar API](https://www.nuget.org/packages/Twizzar.Api/) nuget packages to each UnitTest project.
 
 After the [installation](#Installation) you can write your first unit test with Twizzar:
 ```csharp
