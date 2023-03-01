@@ -53,7 +53,7 @@ The NuGet Packages is available at: [https://www.nuget.org/packages/Twizzar.Api/
 
 To install the package in your Unit Test Project, use the [Package Manager Console](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-powershell) in Visual Studio:
 ```Powershell
-NuGet\Install-Package Twizzar.Api -Version 0.22.3
+NuGet\Install-Package Twizzar.Api
 ```
 Two packages should now be installed in Visual Studio:
 
