@@ -57,7 +57,7 @@ NuGet\Install-Package Twizzar.Api
 ```
 Two packages should now be installed in Visual Studio:
 
-![image](https://user-images.githubusercontent.com/5276871/206126506-b6c2d1a9-dfa6-4480-bef3-c2d6ac842430.png)
+![image](https://user-images.githubusercontent.com/5276871/223176737-121c7c4d-3f90-4453-a3b9-2b1bf8083e98.png)
 
 > __Note__ After installing the NuGet packages, we recommend closing all Visual Studio instances and restart them to ensure the Twizzar Analyzer which generates source code is working correctly.
 
@@ -67,7 +67,7 @@ The Extension should now be available under the Extension Menu:
 
 ![slice1](https://user-images.githubusercontent.com/5276871/206130125-42cad2f8-7d07-4dbf-b10d-aa2f153d233a.png)
 
-# Key Konzepts
+# Key Conzepts
 
 ## Item Builder
 Twizzar uses the `ItemBuilder` class as an entry point for retrieving an Instance. The ItemBuilder uses the builder pattern to provide a fluent API for configuring the Dependencies of the Instance requested. We call the requested instance Fixture Item in Twizzar.
