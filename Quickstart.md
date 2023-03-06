@@ -1,9 +1,9 @@
 # Requirements
 * Visual Studio 2022 for Windows
-* **Any .Net Version** compatible with **.Net Standard 2.0** (see combatibility list)
+* **Any .Net Version** compatible with **.Net Standard 2.0** (see compatibility list)
 
 <details>
-  <summary>.NET Standard 2.0 combatibility list</summary>
+  <summary>.NET Standard 2.0 compatibility list</summary>
 
   See also [https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0](https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0)
 
@@ -20,15 +20,15 @@
 </details>
 
 # First Steps
-Twizzar consists of two nuget packages and one Visual Studio Extension:
+Twizzar consists of two NuGet packages and one Visual Studio Extension:
 
 1. **Twizzar API** Contains the methods used in unit tests for building up the test fixture.  
 2. **Twizzar Analyzer** Generates code at compile time which is used by the Twizzar API to provide an easy-to-use selection of the dependencies for configuration.  
 3. **Twizzar VsAddin** Provides a User Interface for easy configuration of the Fixtures.
 
-To run Twizzar, install the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=vi-sit.twizzar-vs22) and add the [Twizzar API](https://www.nuget.org/packages/Twizzar.Api/) nuget packages to each UnitTest project.
+To run Twizzar, install the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=vi-sit.twizzar-vs22) and add the [Twizzar API](https://www.nuget.org/packages/Twizzar.Api/) NuGet packages to each Unit Test project.
 
-After the [installation](#Installation) you can write your first unit test with Twizzar:
+After the [installation](#Installation), you can write your first unit test with Twizzar:
 ```csharp
 [Test]
 public void MyFirstTest()
@@ -49,9 +49,9 @@ public void MyFirstTest()
 # Installation
 
 ## NuGet
-The NuGet Packages is available at: [https://www.nuget.org/packages/Twizzar.Api/](https://www.nuget.org/packages/Twizzar.Api/)
+The NuGet packages is available at: [https://www.nuget.org/packages/Twizzar.Api/](https://www.nuget.org/packages/Twizzar.Api/)
 
-To install the package in your Unit Test Project, use the [Package Manager Console](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-powershell) in Visual Studio:
+To install the package in your unit test project, use the [Package Manager Console](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-powershell) in Visual Studio:
 ```Powershell
 NuGet\Install-Package Twizzar.Api
 ```
@@ -62,7 +62,7 @@ Two packages should now be installed in Visual Studio:
 > __Note__ After installing the NuGet packages, we recommend closing all Visual Studio instances and restart them to ensure the Twizzar Analyzer which generates source code is working correctly.
 
 ## Extension for Visual Studio
-Download the Extension from the Visual Studio Marketplace: [https://marketplace.visualstudio.com/items?itemName=vi-sit.twizzar-vs22](https://marketplace.visualstudio.com/items?itemName=vi-sit.twizzar-vs22).
+Download the extension from the Visual Studio Marketplace: [https://marketplace.visualstudio.com/items?itemName=vi-sit.twizzar-vs22](https://marketplace.visualstudio.com/items?itemName=vi-sit.twizzar-vs22).
 The Extension should now be available under the Extension Menu:
 
 ![slice1](https://user-images.githubusercontent.com/5276871/206130125-42cad2f8-7d07-4dbf-b10d-aa2f153d233a.png)
@@ -70,38 +70,38 @@ The Extension should now be available under the Extension Menu:
 # Key Conzepts
 
 ## Item Builder
-Twizzar uses the `ItemBuilder` class as an entry point for retrieving an Instance. The ItemBuilder uses the builder pattern to provide a fluent API for configuring the Dependencies of the Instance requested. We call the requested instance Fixture Item in Twizzar.
+Twizzar uses the `ItemBuilder` class as an entry point for retrieving an instance. The ItemBuilder uses the builder pattern to provide a fluent API for configuring the dependencies of the instance requested. We call the requested instance Fixture Item in Twizzar.
 ```csharp 
 using Twizzar.Fixture;
 
-// Generates a potion with the name: Mana Potion
+// Generates a potion with the name: mana potion
 var potion = new ItemBuilder<Potion>()
     .With(p => p.Name.Value("Mana Potion"))
     .Build();
 ```
 
-> __Note__ If you are using C#10 use global using Twizzar.Fixture; in your Unit Test Project.
+> __Note__ If you are using C#10 use global using Twizzar.Fixture; in your unit test project.
 
-The `With` method can be used to configure Members of the Fixture Item. The With Method accepts a function which returns a `MemberConfig` to create this `MemberConfig` Twizzar provides a path class as a parameter to the function to select and then configure a Member.
+The `With` method can be used to configure members of the Fixture Item. The With method accepts a function which returns a `MemberConfig` to create this `MemberConfig` Twizzar provides a path class as a parameter to the function to select and then configure a member.
 <details>
-  <summary>Definition Member</summary>
+  <summary>Definition member</summary>
   <blockquote>
-  In Twizzar we consider the following as a Member of a Class, struct, interface or record:
+  In Twizzar we consider the following as a member of a class, struct, interface or record:
 
-  * Field
-  * Property
-  * Method (only available for interfaces)
-  * Constructor Parameter
+  * field
+  * property
+  * method (only available for interfaces)
+  * constructor parameter
   </blockquote>
 </details>
 
-The path class is automatically generated by the Twizzar. Analyzer with a [Source Generator](https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/source-generators-overview). Properties and fileds can be selected by their name, Constructor parameter can be selected with `Ctor.<ParameterName>` and methods can be selected by `<MethodName>_<ReturnType>`. We call it a path class because it is possible to access members further down in the dependency tree. When a Potion with an Ingredient with the Name "Mana Potion" as the Ingredient1 Property is required as show in this tree:
+The path class is automatically generated by the Twizzar. Analyzer with a [Source Generator](https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/source-generators-overview). Properties fields can be selected by their name, constructor parameter can be selected with `Ctor.<ParameterName>` and methods can be selected by `<MethodName>_<ReturnType>`. We call it a path class because it is possible to access members further down in the dependency tree. When a potion with an ingredient with the name "Mana Potion" as the Ingredient1 property is required as show in this tree:
 ```
 Potion
 ┗━ Ingredient1
    ┗━ Name: "Mana Potion"
 ```
-It can be selected over the path class by selecting the right path `p.Ingredient1.Name`. Or also over the Constructor: `p.Ctor.ingredient1.Name`.
+It can be selected over the path class by selecting the right path `p.Ingredient1.Name`. Or also over the constructor: `p.Ctor.ingredient1.Name`.
 
 When we look at the [Potion](https://github.com/Twizzar/Twizzar/blob/main/examples/PotionDeliveryService/PotionDeliveryService/Potions.cs), it requires four additional parameters to be created.
 ```csharp
@@ -119,7 +119,7 @@ public class Potion
 }
 ```
 
-But we only configured the Name. Twizzar provides for all not configured Members a [default behavior](./Default-behavior), for example for a string a unique value will be used and for an interface a Mock object will be used. For Classes or structs, the greatest constructor will be used and all its parameter will be resolved with the default behavior.
+But we only configured the name. Twizzar provides for all not configured members a [default behavior](./Default-behavior), for example for a string a unique value will be used and for an interface a mock object will be used. For classes or structs, the greatest constructor will be used and all its parameter will be resolved with the default behavior.
 <details>
   <summary>Definition of the greatest constructor</summary>
     <blockquote>The greatest constructor is defined as the constructor with the most parameters. When there are more than one constructor with max parameters, then one is selected over a hash function by Twizzar. The selection is arbitrary but deterministic. This always means the same constructor is selected.
@@ -154,7 +154,7 @@ When a Fixture Item is configured over the Twizzar UI a new Custom Item Builder 
 1.  A new File is generated with the postfix `.twizzar.cs` for projects with the new cproj structure, the File will be nested under the unit test.  
 ![image](https://user-images.githubusercontent.com/5276871/206185559-576bae68-33fb-49d3-a037-8ff5e748e0a8.png)  
 2.  The unit test class will be made partial.
-3.  In the new generated file, a new partial class for the Unit Test class is generated
+3.  In the new generated file, a new partial class for the unit test class is generated
 4.  A new Custom Item Builder class is generated in the generated file.
 5.  The `new ItemBuilder<T>()` statement will be changed to `new CustomItemBuilderName()`
 6.  For the CustomItemBuilderName a unique name will be generated.  
@@ -164,10 +164,10 @@ When a Fixture Item is configured over the Twizzar UI a new Custom Item Builder 
 
 > __Note__ Rename the autogenerated name of the Custom Item Builder with the Visual Studio refactor option to something meaning full like ManaPotionBuilder.
 
-When further configurations are made, then they will be added to the Custom Item Builder constructor body. It is also possible to write your own code into the Custom Item Builder if desired. The generated Custom Item Builder are generated to only be visible by the unit test where they were generated. It is also possible to move them as desired. The Twizzar UI will work regardless of the Location of the Custom Item Builder as long as the Type is discoverable by the unit test.
+When further configurations are made, then they will be added to the Custom Item Builder constructor body. It is also possible to write your own code into the Custom Item Builder if desired. The generated Custom Item Builder are generated to only be visible by the unit test where they were generated. It is also possible to move them as desired. The Twizzar UI will work regardless of the location of the Custom Item Builder as long as the type is discoverable by the unit test.
 
 # Examples
-An example project can be found under [examples/PotionDeliveryService](https://github.com/Twizzar/Twizzar/tree/main/examples/PotionDeliveryService), this is a good starting point to get Familiar with Twizzar.
+An example project can be found under [examples/PotionDeliveryService](https://github.com/Twizzar/Twizzar/tree/main/examples/PotionDeliveryService), this is a good starting point to get familiar with Twizzar.
 
 # Advanced Functionality
 ## Build Many
@@ -186,7 +186,7 @@ Assert.That(bluePotions, Is.Unique);
 ```
 
 ## Item Scope
-Consider the following Service:
+Consider the following service:
 ```csharp
 public class Consumer{
   private readonly IEffect _effect;
@@ -200,7 +200,7 @@ public class Consumer{
   }
 }
 ```
-When we now want to validate if the `Apply` method of the `IEffect` interface is called, we need access to the Effect object.
+When we now want to validate if the `Apply` method of the `IEffect` interface is called, we need access to the effect object.
 
 To get access to instances resolved by Twizzar, the `ItemScope` can be used. The scope can be used to get dependencies which are resolved and set by the ItemBuilder.
 ```csharp
@@ -215,7 +215,7 @@ effectMock.Verify(effect => effect.Apply(consumer));
 ```
 > __Note__ only configured member are available in the `ItemScope`, this is a subject to change in future releases of Twizzar.
 
-`GetAsMoq` returns the Mock of the object resolved it is also possible to directly get the instance with `Get`.
+`GetAsMoq` returns the Mock of the object resolved, it is also possible to directly get the instance with `Get`.
 ```csharp
 // When BuildWithScope is used, a tuple with the built item and the scope is returned.
 var (potion, scope) = new BluePotionBuilder().BuildWithScope();
