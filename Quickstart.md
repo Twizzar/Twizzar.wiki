@@ -146,7 +146,7 @@ To configure a [basic type](./Basic-types), a value can be entered:
 Non-basic type can be expanded, and their member can be configured directly.
 ![image](https://user-images.githubusercontent.com/5276871/206161545-8d6df286-5eb8-449d-82b1-2757a87408e9.png)
 
-It is also possible to change the resolved type.
+It is also possible to change the resolved type, by opening the autocomplete with <kbd>CTRL</kbd> + <kbd>Space</kbd> and selecting a different type.
 ![image](https://user-images.githubusercontent.com/5276871/206161395-747e7b38-277e-4816-96ae-5d44da03169a.png)
 
 ## Custom Item Builder
@@ -223,4 +223,3 @@ var (potion, scope) = new BluePotionBuilder().BuildWithScope();
 var potionColor = scope.Get(p => p.Color);
 Assert.That(potionColor, Is.EqualTo(potion.Color));
 ```
-It is planned to support other mocking frameworks in the future.
