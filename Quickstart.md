@@ -1,6 +1,6 @@
 # Requirements
 * Visual Studio 2022 for Windows
-* **All .Net Version** compatible with **.Net Standard 2.0** (see combatibility list)
+* **Any .Net Version** compatible with **.Net Standard 2.0** (see combatibility list)
 
 <details>
   <summary>.NET Standard 2.0 combatibility list</summary>
