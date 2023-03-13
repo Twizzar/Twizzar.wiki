@@ -1,6 +1,8 @@
 Welcome to the Twizzar Wiki!
 
-<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=1cofloA_DoM&feature=youtu.be"><img src="https://img.youtube.com/vi/1cofloA_DoM/maxresdefault.jpg" align="left" height="48" width="48" ></a>
+<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=1cofloA_DoM&feature=youtu.be">
+<img src="https://img.youtube.com/vi/1cofloA_DoM/maxresdefault.jpg" align="left" height="48" width="48" >
+</a>
 
 
 To get started with Twizzar, check out our Quickstart guide or the videos below.
