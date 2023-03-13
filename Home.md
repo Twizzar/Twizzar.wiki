@@ -1,15 +1,15 @@
 Welcome to the Twizzar Wiki!
 
-To get started with Twizzar, check out our Quickstart guide or the videos below.
+To get started with Twizzar, check out our [Quickstart](./Quickstart) guide or the videos below.
 
--> **[Quickstart](./Quickstart)**
+->  **[Quickstart](./Quickstart)**
 
 ## Introduction videos
 
 ### Installation an Quickstart
 In this video we would like to give you a quickstart with Twizzar. From the installation to the first unit test.
 
-<a href="https://www.youtube.com/watch?v=1cofloA_DoM&feature=youtu.be">
+<a href="https://www.youtube.com/watch?v=1cofloA_DoM">
 <img src="https://img.youtube.com/vi/1cofloA_DoM/maxresdefault.jpg" width="500" >
 </a>
 
@@ -17,5 +17,14 @@ To use Twizzar, you need the Visual Studio Extension and two NuGet packages, whi
 - Download the Extension from the Visual Studio Marketplace: https://twizzar.com/vs-addin
 - The NuGet packages are available at: https://twizzar.com/nuget
 
+### Arrange and Act
+In this video we would like to give you a brief introduction to the Twizzar testing toolkit. In particular, we will look at the test setup and the Arrange section.
+
+<a href="https://www.youtube.com/watch?v=7DsTS2PLP3w">
+<img src="https://img.youtube.com/vi/7DsTS2PLP3w/maxresdefault.jpg" width="500" >
+</a>
+
 ## More links
 - Twizzar Website [https://www.twizzar.com/](https://www.twizzar.com/).
+- Visual Studio Marketplace: https://twizzar.com/vs-addin
+- NuGet packages: https://twizzar.com/nuget
