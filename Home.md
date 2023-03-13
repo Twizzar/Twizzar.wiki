@@ -1,4 +1,3 @@
-# Twizzar Wiki
 Welcome to the Twizzar Wiki!
 
 To get started with Twizzar, check out our Quickstart guide or the videos below.
