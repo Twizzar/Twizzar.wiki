@@ -1,6 +1,6 @@
 Welcome to the Twizzar Wiki!
 
-To get started with Twizzar, check out our [Quickstart](./Quickstart) guide or the videos below.
+To get started with Twizzar, check out our [Quickstart](./Quickstart) guide and the videos below.
 
 ->  **[Quickstart](./Quickstart)**
 
