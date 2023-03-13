@@ -21,7 +21,7 @@ To use Twizzar, you need the Visual Studio Extension and two NuGet packages, whi
 In this video we would like to give you a brief introduction to the Twizzar testing toolkit. In particular, we will look at the test setup and the Arrange section.
 
 <a href="https://www.youtube.com/watch?v=7DsTS2PLP3w">
-<img src="https://img.youtube.com/vi/7DsTS2PLP3w/maxresdefault.jpg" width="500" >
+<img src="https://user-images.githubusercontent.com/1138232/224724298-3d967752-45cb-4007-9021-88ff01281bf3.jpg" width="500" >
 </a>
 
 ## More links
