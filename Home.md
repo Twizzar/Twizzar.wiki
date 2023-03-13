@@ -8,7 +8,7 @@ To get started with Twizzar, check out our Quickstart guide or the videos below.
 
 ### From the installation to the first unit test
 
-[![Watch the video](https://img.youtube.com/vi/T-D1KVIuvjA/maxresdefault.jpg)](https://youtu.be/T-D1KVIuvjA)
+[![Watch the video](https://img.youtube.com/vi/1cofloA_DoM/maxresdefault.jpg)](https://www.youtube.com/watch?v=1cofloA_DoM&feature=youtu.be)
 
 
 In this video we would like to give you a quickstart with Twizzar. From the installation to the first unit test.
