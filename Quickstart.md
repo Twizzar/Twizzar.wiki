@@ -185,41 +185,76 @@ Assert.That(bluePotions, Has.Count.EqualTo(50));
 Assert.That(bluePotions, Is.Unique);
 ```
 
-## Item Scope
+## Item Context
 Consider the following service:
 ```csharp
 public class Consumer{
-  private readonly IEffect _effect;
+  private readonly IEffect _effect;
 
-  public Consumer(IEffect effect){
-    _effect = effect;
-  }
+  public Consumer(IEffect effect){
+    _effect = effect;
+  }
 
-  public void Apply(){
-    _effect.Apply(this);
-  }
+  public void Apply(){
+    _effect.Apply(this);
+  }
 }
 ```
 When we now want to validate if the `Apply` method of the `IEffect` interface is called, we need access to the effect object.
 
-To get access to instances resolved by Twizzar, the `ItemScope` can be used. The scope can be used to get dependencies which are resolved and set by the ItemBuilder.
+To validate that the `Apply` method is called, the `ItemContext` can be used. The context can be used to get dependencies which are resolved and set by the ItemBuilder. But also for validating if a method was called.
 ```csharp
-var (consumer, scope) = new ItemBuilder<Consumer>()
+var consumer = new MyConsumerBuilder()
     .With(p => p.Ctor.effect.Stub<IEffect>())
-    .BuildWithScope();
+    .Build(out var context);
 
 consumer.Apply();
 
-Mock<IEffect> effectMock = scope.GetAsMoq(p => p.Ctor.effect);
-effectMock.Verify(effect => effect.Apply(consumer));
+// to verify that the Apply method is called we select the Apply method.
+// and the verify it with the Called method.
+context.Verify(p => p.Ctor.effect.Apply)
+    .Called();
 ```
-> __Note__ only configured member are available in the `ItemScope`, this is a subject to change in future releases of Twizzar.
+> __Note__ The context can only be retrieved form a custom ItemBuilder.
 
-`GetAsMoq` returns the Mock of the object resolved, it is also possible to directly get the instance with `Get`.
+It is also possible to validate if a method is called with the right parameter. For this, Twizzar provides methods which get automatically generated.
 ```csharp
-// When BuildWithScope is used, a tuple with the built item and the scope is returned.
-var (potion, scope) = new BluePotionBuilder().BuildWithScope();
+public interface IStorage
+{
+    void Store(IIngredient ingredient);
+    IIngredient Take(string ingredientName);
+}
 
-var potionColor = scope.Get(p => p.Color);
+var storage = new MyIStorageBuilder()
+    .Build(out var context);
+
+// To verify IStorage.Take is called where the ingredientName is MyPotion
+context.Verify(p => p.Take)
+    .WhereIngredientNameIs("MyPotion")
+    .Called();
+
+// It is also possible to use a predicate to check for parameters
+// here we check if the IStorage.Store method was called and the ingredient provided has the Name Mushroom.
+context.Verify(p => p.Store)
+    .WhereIngredientIs(ingredient => ingredient.Name == "Mushroom");
+
+// If we setup the IStorage.Take method to return an specific ingredient, and the want to check if IStorage.Store is called and the setuped ingredient was provided as parameter we could do the following:
+var ingredient = context.Get(p => p.Take);
+context.Verify(p => p.Store)
+    .WhereIngredientIs(ingredient)
+    .Called();
+
+// But Twizzar also provides a Verify which can handle this in one statement.
+context.Verify(p => p.Store)
+    .WhereIngredientIs(p => p.Take)
+    .Called();
+```
+
+To get a dependency, the Get method of the context can be used.
+```csharp
+var potion = new BluePotionBuilder()
+    .Build(out var context);
+
+var potionColor = context.Get(p => p.Color);
 Assert.That(potionColor, Is.EqualTo(potion.Color));
 ```
