@@ -1,6 +1,6 @@
 # Index
 
-- [Shortcuts](TestCreation/Shortcuts.md)
+- [Shortcuts](TestCreation/Shortcuts)
   - [Key Bindings](TestCreation/Shortcuts.md#key-bindings)
   - [Shortcuts zurücksetzten](TestCreation/Shortcuts.md#shortcuts-zurücksetzen)
   - [Shortcuts definieren](TestCreation/Shortcuts.md#shortcuts-definieren)
