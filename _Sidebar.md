@@ -3,7 +3,7 @@
 - [Home](./Home)
 - [Quickstart](./Quickstart)
 - [Analyzer diagnostics](./Analyzer-diagnostics)
-- [Test creation](./TestCreation)
+- [Test creation](./Test-creation)
   - [Shortcuts](./Shortcuts)
   - [Configuration](./Configuration)
   - [Mapping](./Mapping)
