@@ -1,34 +1,38 @@
 # Requirements
-* Visual Studio 2022 for Windows
-* **Any .Net Version** compatible with **.Net Standard 2.0** (see compatibility list)
+
+- Visual Studio 2022 for Windows
+- **Any .Net Version** compatible with **.Net Standard 2.0** (see compatibility list)
 
 <details>
   <summary>.NET Standard 2.0 compatibility list</summary>
 
-  See also [https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0](https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0)
+See also [https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0](https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0)
 
-  | .NET implementation        | Version support                               |
-  | -------------------------- | --------------------------------------------- |
-  | .NET and .NET Core         | 2.0, 2.1, 2.2, 3.0, 3.1, 5.0, 6.0, 7.0        |
-  | .NET Framework 1           | 4.6.1 2, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, 4.8.1 |
-  | Mono                       | 5.4, 6.4                                      |
-  | Xamarin.iOS                | 10.14, 12.16                                  |
-  | Xamarin.Mac                | 3.8, 5.16                                     |
-  | Xamarin.Android            | 8.0, 10.0                                     |
-  | Universal Windows Platform | 10.0.16299, TBD                               |
-  | Unity                      | 2018.1                                        |
+| .NET implementation        | Version support                               |
+| -------------------------- | --------------------------------------------- |
+| .NET and .NET Core         | 2.0, 2.1, 2.2, 3.0, 3.1, 5.0, 6.0, 7.0        |
+| .NET Framework 1           | 4.6.1 2, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, 4.8.1 |
+| Mono                       | 5.4, 6.4                                      |
+| Xamarin.iOS                | 10.14, 12.16                                  |
+| Xamarin.Mac                | 3.8, 5.16                                     |
+| Xamarin.Android            | 8.0, 10.0                                     |
+| Universal Windows Platform | 10.0.16299, TBD                               |
+| Unity                      | 2018.1                                        |
+
 </details>
 
 # First Steps
+
 Twizzar consists of two NuGet packages and one Visual Studio Extension:
 
-1. **Twizzar API** Contains the methods used in unit tests for building up the test fixture.  
-2. **Twizzar Analyzer** Generates code at compile time which is used by the Twizzar API to provide an easy-to-use selection of the dependencies for configuration.  
+1. **Twizzar API** Contains the methods used in unit tests for building up the test fixture.
+2. **Twizzar Analyzer** Generates code at compile time which is used by the Twizzar API to provide an easy-to-use selection of the dependencies for configuration.
 3. **Twizzar VsAddin** Provides a User Interface for easy configuration of the Fixtures.
 
 To run Twizzar, install the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=vi-sit.twizzar-vs22) and add the [Twizzar API](https://www.nuget.org/packages/Twizzar.Api/) NuGet packages to each Unit Test project.
 
 After the [installation](#Installation), you can write your first unit test with Twizzar:
+
 ```csharp
 [Test]
 public void MyFirstTest()
@@ -49,19 +53,23 @@ public void MyFirstTest()
 # Installation
 
 ## NuGet
+
 The NuGet packages is available at: [https://www.nuget.org/packages/Twizzar.Api/](https://www.nuget.org/packages/Twizzar.Api/)
 
 To install the package in your unit test project, use the [Package Manager Console](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-powershell) in Visual Studio:
+
 ```Powershell
 NuGet\Install-Package Twizzar.Api
 ```
+
 Two packages should now be installed in Visual Studio:
 
 ![image](https://user-images.githubusercontent.com/5276871/223176737-121c7c4d-3f90-4453-a3b9-2b1bf8083e98.png)
 
-> __Note__ After installing the NuGet packages, we recommend closing all Visual Studio instances and restart them to ensure the Twizzar Analyzer which generates source code is working correctly.
+> **Note** After installing the NuGet packages, we recommend closing all Visual Studio instances and restart them to ensure the Twizzar Analyzer which generates source code is working correctly.
 
 ## Extension for Visual Studio
+
 Download the extension from the Visual Studio Marketplace: [https://marketplace.visualstudio.com/items?itemName=vi-sit.twizzar-vs22](https://marketplace.visualstudio.com/items?itemName=vi-sit.twizzar-vs22).
 The Extension should now be available under the Extension Menu:
 
@@ -70,8 +78,10 @@ The Extension should now be available under the Extension Menu:
 # Key Concepts
 
 ## Item Builder
+
 Twizzar uses the `ItemBuilder` class as an entry point for retrieving an instance. The ItemBuilder uses the builder pattern to provide a fluent API for configuring the dependencies of the instance requested. We call the requested instance Fixture Item in Twizzar.
-```csharp 
+
+```csharp
 using Twizzar.Fixture;
 
 // Generates a potion with the name: mana potion
@@ -80,30 +90,34 @@ var potion = new ItemBuilder<Potion>()
     .Build();
 ```
 
-> __Note__ If you are using C#10 use global using Twizzar.Fixture; in your unit test project.
+> **Note** If you are using C#10 use global using Twizzar.Fixture; in your unit test project.
 
 The `With` method can be used to configure members of the Fixture Item. The With method accepts a function which returns a `MemberConfig` to create this `MemberConfig` Twizzar provides a path class as a parameter to the function to select and then configure a member.
+
 <details>
   <summary>Definition member</summary>
   <blockquote>
   In Twizzar we consider the following as a member of a class, struct, interface or record:
 
-  * field
-  * property
-  * method (only available for interfaces)
-  * constructor parameter
+- field
+- property
+- method (only available for interfaces)
+- constructor parameter
   </blockquote>
 </details>
 
 The path class is automatically generated by the Twizzar. Analyzer with a [Source Generator](https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/source-generators-overview). Properties fields can be selected by their name, constructor parameter can be selected with `Ctor.<ParameterName>` and methods can be selected by `<MethodName>_<ReturnType>`. We call it a path class because it is possible to access members further down in the dependency tree. When a potion with an ingredient with the name "Mana Potion" as the Ingredient1 property is required as show in this tree:
+
 ```
 Potion
 ┗━ Ingredient1
    ┗━ Name: "Mana Potion"
 ```
+
 It can be selected over the path class by selecting the right path `p.Ingredient1.Name`. Or also over the constructor: `p.Ctor.ingredient1.Name`.
 
 When we look at the [Potion](https://github.com/Twizzar/Twizzar/blob/main/examples/PotionDeliveryService/PotionDeliveryService/Potions.cs), it requires four additional parameters to be created.
+
 ```csharp
 public class Potion
 {
@@ -113,13 +127,14 @@ public class Potion
     IIngredient ingredient2,
     IEffect effect,
     PotionColor color)
-    { 
-      ... 
+    {
+      ...
     }
 }
 ```
 
 But we only configured the name. Twizzar provides for all not configured members a [default behavior](./Default-behavior), for example for a string a unique value will be used and for an interface a mock object will be used. For classes or structs, the greatest constructor will be used and all its parameter will be resolved with the default behavior.
+
 <details>
   <summary>Definition of the greatest constructor</summary>
     <blockquote>The greatest constructor is defined as the constructor with the most parameters. When there are more than one constructor with max parameters, then one is selected over a hash function by Twizzar. The selection is arbitrary but deterministic. This always means the same constructor is selected.
@@ -127,7 +142,8 @@ But we only configured the name. Twizzar provides for all not configured members
 </details>
 
 ## Twizzar UI
-For easy configuration, the Twizzar UI can be used. To open it use the arrow behind the ItemBuilder or use the Twizzar open/close shortcut (<kbd>Ctrl</kbd> + <kbd>T</kbd>, <kbd>Ctrl</kbd> + <kbd>T</kbd>).  
+
+For easy configuration, the Twizzar UI can be used. To open it use the arrow behind the ItemBuilder or use the Twizzar open/close shortcut (<kbd>Ctrl</kbd> + <kbd>T</kbd>, <kbd>Ctrl</kbd> + <kbd>T</kbd>).
 
 ![image](https://user-images.githubusercontent.com/5276871/206156959-e5606dea-096d-4538-9804-428fa1a98364.png)
 
@@ -136,10 +152,11 @@ The Twizzar UI has three columns.
 The Twizzar UI shows all configurable members in the first column, an input field to configure the members in the second column and the type of the member in the third column. To navigate the UI, use the arrow keys and open or close sub member by the Twizzar open/close shortcut (<kbd>Ctrl</kbd> + <kbd>T</kbd>, <kbd>Ctrl</kbd> + <kbd>T</kbd>). To close the UI press <kbd>ESC</kbd>.
 
 To configure a [basic type](./Basic-types), a value can be entered:
-* for string, enter the text surrounded by `"` ("Mana Potion")
-* for char enter a character surrounded by `'` ('a')
-* for numeric types, simply enter a number (5.6)
-* for enums type the enum class and then the enum value separated by a `.` (`PotionColor.Blue`)
+
+- for string, enter the text surrounded by `"` ("Mana Potion")
+- for char enter a character surrounded by `'` ('a')
+- for numeric types, simply enter a number (5.6)
+- for enums type the enum class and then the enum value separated by a `.` (`PotionColor.Blue`)
 
 ![image](https://user-images.githubusercontent.com/5276871/206160880-85ed004e-459f-48b4-b75e-0250ad0d9452.png)
 
@@ -150,27 +167,31 @@ It is also possible to change the resolved type, by opening the autocomplete wit
 ![image](https://user-images.githubusercontent.com/5276871/206161395-747e7b38-277e-4816-96ae-5d44da03169a.png)
 
 ## Custom Item Builder
+
 When a Fixture Item is configured over the Twizzar UI a new Custom Item Builder will be declared, this required the following steps:
-1.  A new File is generated with the postfix `.twizzar.cs` for projects with the new cproj structure, the File will be nested under the unit test.  
-![image](https://user-images.githubusercontent.com/5276871/206185559-576bae68-33fb-49d3-a037-8ff5e748e0a8.png)  
-2.  The unit test class will be made partial.
-3.  In the new generated file, a new partial class for the unit test class is generated
-4.  A new Custom Item Builder class is generated in the generated file.
-5.  The `new ItemBuilder<T>()` statement will be changed to `new CustomItemBuilderName()`
-6.  For the CustomItemBuilderName a unique name will be generated.  
+
+1.  A new File is generated with the postfix `.twizzar.cs` for projects with the new cproj structure, the File will be nested under the unit test.  
+    ![image](https://user-images.githubusercontent.com/5276871/206185559-576bae68-33fb-49d3-a037-8ff5e748e0a8.png)
+2.  The unit test class will be made partial.
+3.  In the new generated file, a new partial class for the unit test class is generated
+4.  A new Custom Item Builder class is generated in the generated file.
+5.  The `new ItemBuilder<T>()` statement will be changed to `new CustomItemBuilderName()`
+6.  For the CustomItemBuilderName a unique name will be generated.
 
 ![NestedFiles](https://user-images.githubusercontent.com/5276871/206193551-2a5114f8-dcea-4b7c-b96d-7f325f1b818b.png)
 
-
-> __Note__ Rename the autogenerated name of the Custom Item Builder with the Visual Studio refactor option to something meaning full like ManaPotionBuilder.
+> **Note** Rename the autogenerated name of the Custom Item Builder with the Visual Studio refactor option to something meaning full like ManaPotionBuilder.
 
 When further configurations are made, then they will be added to the Custom Item Builder constructor body. It is also possible to write your own code into the Custom Item Builder if desired. The generated Custom Item Builder are generated to only be visible by the unit test where they were generated. It is also possible to move them as desired. The Twizzar UI will work regardless of the location of the Custom Item Builder as long as the type is discoverable by the unit test.
 
 # Examples
+
 An example project can be found under [examples/PotionDeliveryService](https://github.com/Twizzar/Twizzar/tree/main/examples/PotionDeliveryService), this is a good starting point to get familiar with Twizzar.
 
 # Advanced Functionality
+
 ## Build Many
+
 If many unique instances are needed of a specific type, the `BuildMany(int count)` Method of the `ItemBuilder` can be used to get more than one instance. It is important to note that for each item a new object is created and configurations set to unique also get resolved with different vales for each item.
 
 ```csharp
@@ -186,7 +207,9 @@ Assert.That(bluePotions, Is.Unique);
 ```
 
 ## Item Context
+
 Consider the following service:
+
 ```csharp
 public class Consumer{
   private readonly IEffect _effect;
@@ -200,9 +223,11 @@ public class Consumer{
   }
 }
 ```
+
 When we now want to validate if the `Apply` method of the `IEffect` interface is called, we need access to the effect object.
 
 To validate that the `Apply` method is called, the `ItemContext` can be used. The context can be used to get dependencies which are resolved and set by the ItemBuilder. But also for validating if a method was called.
+
 ```csharp
 var consumer = new MyConsumerBuilder()
     .With(p => p.Ctor.effect.Stub<IEffect>())
@@ -215,9 +240,11 @@ consumer.Apply();
 context.Verify(p => p.Ctor.effect.Apply)
     .Called();
 ```
-> __Note__ The context can only be retrieved form a custom ItemBuilder.
+
+> **Note** The context can only be retrieved form a custom ItemBuilder.
 
 It is also possible to validate if a method is called with the right parameter. For this, Twizzar provides methods which get automatically generated.
+
 ```csharp
 public interface IStorage
 {
@@ -251,6 +278,7 @@ context.Verify(p => p.Store)
 ```
 
 To get a dependency, the Get method of the context can be used.
+
 ```csharp
 var potion = new BluePotionBuilder()
     .Build(out var context);
@@ -260,6 +288,7 @@ Assert.That(potionColor, Is.EqualTo(potion.Color));
 ```
 
 ## Setup methods and properties with delegates
+
 It is possible to provide a delegate instead of a literal to a method or property of an interface. The delegate will be called every time the member is invoked.
 
 ```csharp
@@ -293,7 +322,9 @@ var ingredient = new ItemBuilder<IIngredient>()
 _ = ingredient.Name; // Ingredient0
 _ = ingredient.Name; // Ingredient1
 ```
+
 ## Method callbacks
+
 For methods of an interface it is also possible to provide a callback delegate.
 
 ```csharp
