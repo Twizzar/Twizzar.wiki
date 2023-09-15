@@ -33,7 +33,7 @@ The file _(twizzar.template)_ serves as a template for generating the content of
 > - Loops are not allowed
 > - A tag has to start with either upper or lower case alphabetic character. [a..zA..Z]
 
-This code template is designed to help you create unit tests in C# using Twizzar. It includes placeholders for various parts of a unit test, such as the test namespace, test class, test method, and the necessary using statements. Nuget packages to import are specified in [Mapping](./Mapping.md#additional-configurations). Dynamic tags are provided to handle different scenarios, such as arranging objects and invoking methods or properties. Customize this template by replacing the placeholders with your specific code and test logic to efficiantly create unit tests for your C# codebase.
+This code template is designed to help you create unit tests in C# using Twizzar. It includes placeholders for various parts of a unit test, such as the test namespace, test class, test method, and the necessary using statements. Nuget packages to import are specified in [Mapping](./Mapping#additional-configurations). Dynamic tags are provided to handle different scenarios, such as arranging objects and invoking methods or properties. Customize this template by replacing the placeholders with your specific code and test logic to efficiantly create unit tests for your C# codebase.
 
 ## Examples
 
