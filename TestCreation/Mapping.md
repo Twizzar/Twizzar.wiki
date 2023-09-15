@@ -102,7 +102,4 @@ Example templates are located in the example source:
 
 ---
 
-<div style="display: flex; justify-content: space-between">
-    <a href="./Mapping"> ◁ Previous (Mapping)</a>
-    <a href="./Templating"> Next (Templating) ▷</a>
-</div>
+[Next: Templating](./Templating)

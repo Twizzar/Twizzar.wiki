@@ -4,6 +4,7 @@
 - [Quickstart](./Quickstart)
 - [Analyzer diagnostics](./Analyzer-diagnostics)
 - [Test creation](./TestCreation)
+  - [Shortcut](./Shortcut)
   - [Configuration](./Configuration)
   - [Mapping](./Mapping)
   - [Templating](./Templating)

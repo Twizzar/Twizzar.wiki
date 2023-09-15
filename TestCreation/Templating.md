@@ -42,3 +42,7 @@ Example templates are locatd in the example source:
 - [nunit](./DefaultConfigs/NUnit/twizzar.template)
 - [xunit](./DefaultConfigs/XUnit/twizzar.template)
 - [mstest](./DefaultConfigs/MSTest/twizzar.template)
+
+---
+
+[Next: UnitTest generation](./UnitTest-generation)

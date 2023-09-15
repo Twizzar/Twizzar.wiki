@@ -3,10 +3,3 @@ One containing the templates used for controlling the code created, the other is
 
 - [Templating](./Templating)
 - [Mapping](./Mapping)
-
----
-
-<div style="display: flex; justify-content: space-between">
-    <a href="./TestCreation"> ◁ Previous (TestCreation)</a>
-    <a href="./Mapping"> Next (Mapping) ▷</a>
-</div>
