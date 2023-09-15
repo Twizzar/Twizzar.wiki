@@ -39,9 +39,9 @@ This code template is designed to help you create unit tests in C# using Twizzar
 
 Example templates are locatd in the example source:
 
-- [nunit](./DefaultConfigs/NUnit/twizzar.template)
-- [xunit](./DefaultConfigs/XUnit/twizzar.template)
-- [mstest](./DefaultConfigs/MSTest/twizzar.template)
+- [nunit](https://github.com/Twizzar/Twizzar/blob/main/defaultConfigs/NUnit/twizzar.template)
+- [xunit](https://github.com/Twizzar/Twizzar/blob/main/defaultConfigs/XUnit/twizzar.template)
+- [mstest](https://github.com/Twizzar/Twizzar/blob/main/defaultConfigs/MSTest/twizzar.template)
 
 ---
 

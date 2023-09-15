@@ -96,9 +96,9 @@ NUnit3TestAdapter
 
 Example templates are located in the example source:
 
-- [nunit](./DefaultConfigs/NUnit/twizzar.config)
-- [xunit](./DefaultConfigs/XUnit/twizzar.config)
-- [mstest](./DefaultConfigs/MSTest/twizzar.config)
+- [nunit](https://github.com/Twizzar/Twizzar/blob/main/defaultConfigs/NUnit/twizzar.config))
+- [xunit](https://github.com/Twizzar/Twizzar/blob/main/defaultConfigs/XUnit/twizzar.config))
+- [mstest](https://github.com/Twizzar/Twizzar/blob/main/defaultConfigs/MSTest/twizzar.config)
 
 ---
 
