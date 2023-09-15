@@ -1,6 +1,6 @@
 # Index
 
-- [Shortcuts](Shortcuts)
+- [Shortcuts](./Shortcuts)
   - [Key Bindings](Shortcuts.md#key-bindings)
   - [Shortcuts zurücksetzten](Shortcuts.md#shortcuts-zurücksetzen)
   - [Shortcuts definieren](Shortcuts.md#shortcuts-definieren)
