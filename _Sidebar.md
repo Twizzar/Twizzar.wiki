@@ -1,10 +1,10 @@
 # Index
 
-- [Shortcuts](TestCreation/Shortcuts)
-  - [Key Bindings](TestCreation/Shortcuts.md#key-bindings)
-  - [Shortcuts zurücksetzten](TestCreation/Shortcuts.md#shortcuts-zurücksetzen)
-  - [Shortcuts definieren](TestCreation/Shortcuts.md#shortcuts-definieren)
-- [UnitTest generation](TestCreation/UnitTest_Generation.md)
-- [Configuration](TestCreation/Configuration.md)
-  - [Templating](TestCreation/Templating.md)
-  - [Mapping](TestCreation/Mapping.md)
+- [Shortcuts](Shortcuts)
+  - [Key Bindings](Shortcuts.md#key-bindings)
+  - [Shortcuts zurücksetzten](Shortcuts.md#shortcuts-zurücksetzen)
+  - [Shortcuts definieren](Shortcuts.md#shortcuts-definieren)
+- [UnitTest generation](UnitTest_Generation.md)
+- [Configuration](Configuration.md)
+  - [Templating](Templating.md)
+  - [Mapping](Mapping.md)
