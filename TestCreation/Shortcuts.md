@@ -1,7 +1,3 @@
-[Documentation](./_Documentation.md) \ [Shortcuts](./Shortcuts.md)
-
-# Shortcuts
-
 ## Key Bindings
 
 | Command                      | Description                                            | Key binding                                                                              |

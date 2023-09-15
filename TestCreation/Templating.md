@@ -1,7 +1,3 @@
-[Documentation](./_Documentation.md) \ [Configuration](./Configuration.md) \ [Templating](./Templating.md)
-
-## Templating
-
 The file _(twizzar.template)_ serves as a template for generating the content of a unit test. It contains placeholders and code snippets that can be customized to create comprehensive unit tests.
 
 ### Usage

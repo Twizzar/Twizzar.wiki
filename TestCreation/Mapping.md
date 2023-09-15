@@ -1,7 +1,3 @@
-[Documentation](./_Documentation.md) \ [Configuration](./Configuration.md) \ [Mapping](./Mapping.md)
-
-## Mapping
-
 The configuration file _(twizzar.config)_ serves as a central configuration for mapping configurations and various other settings. Its primary purpose is to define mappings between "Member Under Test" (MUT) and corresponding "Test Methods" for automated unit test creation. Additionally, it specifies NuGet packages to be included in newly created projects.
 
 ### Mapping Configurations

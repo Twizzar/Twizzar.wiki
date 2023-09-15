@@ -1,7 +1,3 @@
-[Documentation](./_Documentation.md) \ [Unit Test generation](./UnitTest_Generation.md)
-
-# Unit Test generation
-
 Twizzar automatically creates a unit test for the current member, by either using the Shortcut (<kbd>CTRL</kbd>+<kbd>ALT</kbd>+<kbd>N</kbd>, <kbd>CTRL</kbd>+<kbd>ALT</kbd>+<kbd>N</kbd>) or context menu:
 
 ![Twizzar_CodeEditor_UnitTest_Generation.png](./images/Twizzar_CodeEditor_UnitTest_Generation.png)
