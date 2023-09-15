@@ -1,4 +1,5 @@
 # Index
+
 - [Shortcuts](./Shortcuts.md)
   - [Key Bindings](./Shortcuts.md#key-bindings)
   - [Shortcuts zurücksetzten](./Shortcuts.md#shortcuts-zurücksetzen)
@@ -7,4 +8,3 @@
 - [Configuration](./Configuration.md)
   - [Templating](./Templating.md)
   - [Mapping](./Mapping.md)
-  - [OpenPoints](./OpenPoints.md)

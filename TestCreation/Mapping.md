@@ -98,8 +98,8 @@ NUnit3TestAdapter
 
 ## Examples
 
-Example templates are locatd in the example source:
+Example templates are located in the example source:
 
-- [nunit](./Mapping.md)
-- [xunit](./Mapping.md)
-- [mstest](./Mapping.md)
+- [nunit](./DefaultConfigs/NUnit/twizzar.config)
+- [xunit](./DefaultConfigs/XUnit/twizzar.config)
+- [mstest](./DefaultConfigs/MSTest/twizzar.config)
