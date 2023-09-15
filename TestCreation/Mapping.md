@@ -99,3 +99,10 @@ Example templates are located in the example source:
 - [nunit](./DefaultConfigs/NUnit/twizzar.config)
 - [xunit](./DefaultConfigs/XUnit/twizzar.config)
 - [mstest](./DefaultConfigs/MSTest/twizzar.config)
+
+---
+
+<div style="display: flex; justify-content: space-between">
+    <a href="./Mapping"> ◁ Previous (Mapping)</a>
+    <a href="./Templating"> Next (Templating) ▷</a>
+</div>
