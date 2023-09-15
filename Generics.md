@@ -1,11 +1,7 @@
-## Introduction
-
 This section explains the advanced features of Twizzar for handling generic methods in C#. With Twizzar, you can easily configure, mock, and verify the behavior of generic methods in your unit tests. This feature allows you to set up method responses for different type parameters, specify delegates for method calls, add callbacks, and perform verifications. This section will guide you through the process of using Twizzar to work with generic methods effectively.
 
-## Table of Contents
+**Table of Contents**
 
-- [Introduction](#introduction)
-- [Table of Contents](#table-of-contents)
 - [1. Setting Up Generic Methods](#1-setting-up-generic-methods)
 - [2. Naming of Generic Methods](#2-naming-of-generic-methods)
 - [3. Setting Up Value Delegates](#3-setting-up-value-delegates)
