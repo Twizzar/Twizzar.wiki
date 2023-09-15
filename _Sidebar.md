@@ -11,3 +11,4 @@
   - [UnitTest generation](./UnitTest-generation)
 - [Basic types](./Basic-types)
 - [Default behavior](./Default-behavior)
+- [Generics](./Generics)
