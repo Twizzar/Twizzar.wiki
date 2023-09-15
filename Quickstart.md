@@ -67,7 +67,7 @@ The Extension should now be available under the Extension Menu:
 
 ![slice1](https://user-images.githubusercontent.com/5276871/206130125-42cad2f8-7d07-4dbf-b10d-aa2f153d233a.png)
 
-# Key Conzepts
+# Key Concepts
 
 ## Item Builder
 Twizzar uses the `ItemBuilder` class as an entry point for retrieving an instance. The ItemBuilder uses the builder pattern to provide a fluent API for configuring the dependencies of the instance requested. We call the requested instance Fixture Item in Twizzar.
