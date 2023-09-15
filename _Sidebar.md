@@ -7,6 +7,6 @@
   - [Configuration](./Configuration)
   - [Mapping](./Mapping)
   - [Templating](./Templating)
-  - [UnitTest generation](./UnitTest_Generation)
+  - [UnitTest generation](./UnitTest-generation)
 - [Basic types](./Basic-types)
 - [Default behavior](./Default-behavior)
