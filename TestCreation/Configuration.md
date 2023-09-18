@@ -6,4 +6,4 @@ One containing the templates used for controlling the code created, the other is
 
 ---
 
-[Next Mapping](./Mapping)
+[Next: Mapping](./Mapping)
