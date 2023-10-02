@@ -2,14 +2,14 @@ This section explains the advanced features of Twizzar for handling generic meth
 
 **Table of Contents**
 
-- [1. Setting Up Generic Methods](#1-setting-up-generic-methods)
-- [2. Naming of Generic Methods](#2-naming-of-generic-methods)
-- [3. Setting Up Value Delegates](#3-setting-up-value-delegates)
-- [4. Setting Up a Callback](#4-setting-up-a-callback)
-- [5. Verifying Parameter Usage](#5-verifying-parameter-usage)
+- [Setting Up Generic Methods](#setting-up-generic-methods)
+- [Naming of Generic Methods](#naming-of-generic-methods)
+- [Setting Up Value Delegates](#setting-up-value-delegates)
+- [Setting Up a Callback](#setting-up-a-callback)
+- [Verifying Parameter Usage](#verifying-parameter-usage)
 - [Conclusion](#conclusion)
 
-## 1. Setting Up Generic Methods
+## Setting Up Generic Methods
 
 You can configure generic methods using Twizzar to return specific values for different type parameters. Here's how it works:
 
@@ -38,7 +38,7 @@ interface IGenericExample
 
 In this example, the `SimpleGenericMethod<T>()` method is set up to return `5` when called with `int` or `object` type parameters. Other type parameters will return their default values.
 
-## 2. Naming of Generic Methods
+## Naming of Generic Methods
 
 To differentiate between methods with the same name but different type parameters, Twizzar appends type parameter names to the method name. Here's an example:
 
@@ -71,7 +71,7 @@ interface IGenericExample
 
 In this case, `MyMethod()` becomes `MyMethod`, `MyMethod<T>` becomes `MyMethodT`, and `MyMethod<T, K>()` becomes `MyMethodTK`.
 
-## 3. Setting Up Value Delegates
+## Setting Up Value Delegates
 
 Twizzar allows you to assign delegates to generic methods for custom behavior. Here's an example of setting up a delegate for `CreateList<T>()`:
 
@@ -98,7 +98,7 @@ IList<T> CreateList<T>(params T[] items);
 
 In this example, the `CreateList<T>()` method is configured to use a custom delegate to create a list from the given items.
 
-## 4. Setting Up a Callback
+## Setting Up a Callback
 
 You can add callbacks to generic methods to capture their input parameters and perform custom actions. Here's an example of setting up a callback for `CreateList<T>()`:
 
@@ -120,7 +120,7 @@ public void Setup_a_callback()
 
 In this case, a callback is used to add the input parameters of the `CreateList<T>()` method to the `myList` collection.
 
-## 5. Verifying Parameter Usage
+## Verifying Parameter Usage
 
 Twizzar allows you to verify the usage of parameters in generic methods. Here's an example of verifying parameter usage for the `CreateList<T>()` method:
 
