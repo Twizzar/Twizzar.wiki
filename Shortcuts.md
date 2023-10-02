@@ -20,7 +20,3 @@ On the about window you can find a button "Set default shortcut binding", in the
 Custom shortcuts for the Twizzar commands can be assigned via the build-in options window of Visual Studio: `Main Menu > Tools > Options`
 
 ![Twizzar_Set_Shortcuts](./images/Twizzar_Set_Shortcuts.png)
-
----
-
-[Next: Configuration](./Configuration)

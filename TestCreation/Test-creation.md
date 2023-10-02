@@ -6,4 +6,4 @@ Twizzar simplifies the unit testing process in Visual Studio, enhancing producti
 
 ---
 
-[Next: Shortcuts](./Shortcuts)
+[Next: Configuration](./Configuration)

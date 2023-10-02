@@ -1,4 +1,5 @@
 # TZ0001
+
 ⚠️ TZ0001: Unexpected error occurred in Path Generation.
 
 ## Cause
@@ -10,6 +11,7 @@ An unexpected occurred in he Twizzar analyzer, this most likely happens when a s
 This is most likely a Bug, if Twizzar does not work as expected, please make a Bug report under: [https://github.com/Twizzar/Twizzar/issues](https://github.com/Twizzar/Twizzar/issues)
 
 # TZ0002
+
 ⚠️ TZ0002: Only public and internal types are supported.
 
 ## Cause
