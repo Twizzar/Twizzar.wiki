@@ -6,7 +6,7 @@ To get started with Twizzar, check out our [Quickstart](./Quickstart) guide and 
 
 ## Introduction videos
 
-### Installation an Quickstart
+### Installation and Quickstart
 In this video we would like to give you a quickstart with Twizzar. From the installation to the first unit test.
 
 <a href="https://www.youtube.com/watch?v=1cofloA_DoM">
