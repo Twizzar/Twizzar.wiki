@@ -1,6 +1,6 @@
-# Welcome to the ViTest Wiki
+# Welcome to the Twizzar Wiki
 
-Important aspects of development will be briefly described here.
+Important aspects of development will be briefly described here. The Entries of this wiki are translated form the internal German wiki and only relevant part where transferred.
 
 ## Product Vision
 
