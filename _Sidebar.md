@@ -7,4 +7,4 @@
 - [Solution and project structure](./SolutionAndProjectStructure)
 - [Visual Studio SDK](./VisualStudioSDK)
   - [Color ans styling](./ColorAndStyling)
-  - [Event](./Events)
+  - [Events](./Events)
