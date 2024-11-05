@@ -95,11 +95,11 @@ This page describes how to work in our git branching and review process.
 <img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> create a new branch when working on a feature
 
 <img src="./attachments/TRY-106a6785-1924-4c2c-a626-19b382694d45.svg" width="90"> creating a new task branch form the development branch
-::: mermaid
+```mermaid
 graph LR;
 development((development)) --> F1((123_FeatureA_tb))
 development((development)) --> F2((124_FeatureB_tb))
-:::
+```
 
 ## Tasks
 
@@ -107,13 +107,13 @@ development((development)) --> F2((124_FeatureB_tb))
 
 <img src="./attachments/TRY-106a6785-1924-4c2c-a626-19b382694d45.svg" width="90"> creating a new feature branch from the relevant feature branch
 
-::: mermaid
+```mermaid
 graph LR;
 development((development)) --> F1((123_FeatureA_tb))
 development((development)) --> F2((124_FeatureB_tb))
 F1((123_FeatureA_tb))--> T1((321_TaskA_tb))
 F1((123_FeatureA_tb))--> T2((322_TaskB_tb))
-:::
+```
 
 
 ## Hotfixes (Work in Progress)
@@ -121,10 +121,10 @@ F1((123_FeatureA_tb))--> T2((322_TaskB_tb))
 <img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> create a new branch when working on a hotfix
 
 <img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> create a new hotfix branch from the development branch
-::: mermaid
+```mermaid
 graph LR;
 development((development)) --> H1((123_HotfixA_tb))
-:::
+```
 
 # Commit Message Conventions
 
@@ -158,13 +158,13 @@ development((development)) --> H1((123_HotfixA_tb))
 
 <img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> squash the commits
 
-::: mermaid
+```mermaid
  graph LR;
 rev(Self-review <br/> - qualitiy gate is green <br/> - code is sufficient commented <br/> - tests are green <br/> - check sourcecode quality)
   rev-- self-review finished -->rev2(Peer-review <br/> - test acceptance criterias <br/>- check sourcecode quality <br/> - test functionality <br/> - review the automated tests)
   rev2-- proposed change -->rev
   rev2-- authorize / finish PR -->done(( ))
-:::
+```
 **After self review:**
 
 - mark as approved
@@ -183,14 +183,14 @@ Possible outcomes:
 
 <img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> let another team member review your code and test the changes
 
-::: mermaid
+```mermaid
  graph LR;
   dev(Development <br/> - implementing tasks)-- create PR / push changes -->rev(Self-review <br/> - qualitiy gate is green <br/> - code is sufficient commented <br/> - tests are green <br/> - everythings works)
   rev-- erros found  -->dev
   rev-- self-review finished -->rev2(Peer-review <br/> - test acceptance criterias <br/> - check sourcecode quality <br/> - test functionality)
   rev2-- proposed change -->rev
   rev2-- authorize / finish PR -->done(( ))
-:::
+```
 **After self review:**
 
 - mark as approved
@@ -209,14 +209,14 @@ Possible outcomes:
 
 <img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> let another team member review your code and test the changes
 
-::: mermaid
+```mermaid
  graph LR;
   fix(Fix the bug)-- create PR / push changes -->rev(Self-review <br/> - qualitiy gate is green <br/> - tests are green <br/> - everythings works)
   rev-- erros found  -->fix
   rev-- self-review finished -->rev2(Peer-review <br/> - check sourcecode quality <br/> - test functionality)
   rev2-- proposed change -->rev
   rev2-- authorize / finish PR -->done(( ))
-:::
+```
 **After self review:**
 
 - mark as approved
