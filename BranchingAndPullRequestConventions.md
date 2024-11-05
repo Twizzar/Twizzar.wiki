@@ -126,10 +126,6 @@ graph LR;
 development((development)) --> H1((123_HotfixA_tb))
 ```
 
-# Commit Message Conventions
-
-[Teams Wiki Software Development -> General](https://teams.microsoft.com/l/entity/com.microsoft.teamspace.tab.wiki/tab::6f2398d1-94dd-4eb8-928b-49e440780848?context=%7B%22subEntityId%22%3A%22%7B%5C%22pageId%5C%22%3A2%2C%5C%22sectionId%5C%22%3A3%2C%5C%22origin%5C%22%3A2%7D%22%2C%22channelId%22%3A%2219%3Aef69c4d1a4d14b1c90c5c9b90ebda4f7%40thread.tacv2%22%7D&tenantId=150279cd-6cc0-4b0b-bd2c-f5cde99b0496)
-
 # Review process
 
 ## Pull Request (PR)
