@@ -8,11 +8,6 @@ Important aspects of development will be briefly described here. The Entries of 
 
 ## Product Strategy
 
-### Current Product Strategy
-
->"We want to become the market leader in the field of C# .NET xUnit Testing Tools - focused on Visual Studio extensions.
-Later also for other tools (Rider, Eclipse) and programming languages (e.g., other .NET languages, Java)."
-
 ### Customer Needs
 
 - Time savings
