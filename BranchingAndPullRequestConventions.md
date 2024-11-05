@@ -30,8 +30,8 @@ This page describes how to work in our git branching and review process.
 
 ## Features
 
-<img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> name the branch as follows `feature/featureId_FeatureName_owner`
-<img src="./attachments/EXAMPLE-831ee2f8-2762-4b46-83b8-33f5406f0c9e.svg" width="90"> `feature/321_MeaningfulFeatureName_tb`
+<img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> name the branch as follows `feature/featureId_FeatureName_owner`  
+<img src="./attachments/EXAMPLE-831ee2f8-2762-4b46-83b8-33f5406f0c9e.svg" width="90"> `feature/321_MeaningfulFeatureName_tb`  
 <img src="./attachments/REASON-68463b99-f90f-46fb-b08f-e7093ecd7c0f.svg" width="90"> helps to keep branch names unique in a standardized way and helps to identify the task linked to the branch
 
 <img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> use PascalCase for the `FeatureName`
@@ -46,8 +46,8 @@ This page describes how to work in our git branching and review process.
 
 ## Tasks
 
-<img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> name the branch as follows `task/featureId_FeatureName/taskId_TaskName_ownerAbbreviation `
-<img src="./attachments/EXAMPLE-831ee2f8-2762-4b46-83b8-33f5406f0c9e.svg" width="90"> `task/123_SomeFeature/321_MeaningfulTaskName_tb`
+<img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> name the branch as follows `task/featureId_FeatureName/taskId_TaskName_ownerAbbreviation `  
+<img src="./attachments/EXAMPLE-831ee2f8-2762-4b46-83b8-33f5406f0c9e.svg" width="90"> `task/123_SomeFeature/321_MeaningfulTaskName_tb`  
 <img src="./attachments/REASON-68463b99-f90f-46fb-b08f-e7093ecd7c0f.svg" width="90"> helps to keep branch names unique in a standardized way and helps to identify the task linked to the branch
 
 <img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> use PascalCase for the `TaskName`
@@ -65,8 +65,8 @@ This page describes how to work in our git branching and review process.
 
 <img src="./attachments/TRY-106a6785-1924-4c2c-a626-19b382694d45.svg" width="90"> to fix only one issue per hotfix
 
-<img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> name the branch as follows `hotfix/[taskId_]HotfixName_owner`
-<img src="./attachments/EXAMPLE-831ee2f8-2762-4b46-83b8-33f5406f0c9e.svg" width="90"> `hotfix/321_MeaningfulHotFixName_tb` or `hotfix/MeaningfulHotFixName_tb`
+<img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> name the branch as follows `hotfix/[taskId_]HotfixName_owner`  
+<img src="./attachments/EXAMPLE-831ee2f8-2762-4b46-83b8-33f5406f0c9e.svg" width="90"> `hotfix/321_MeaningfulHotFixName_tb` or `hotfix/MeaningfulHotFixName_tb`  
 <img src="./attachments/REASON-68463b99-f90f-46fb-b08f-e7093ecd7c0f.svg" width="90"> helps to keep branch names unique in a standardized way and helps to identify the task linked to the branch
 
 <img src="./attachments/TRY-106a6785-1924-4c2c-a626-19b382694d45.svg" width="90"> to specify a task or feature id which is relevant to the hotfix
