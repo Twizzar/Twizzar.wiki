@@ -1,30 +1,29 @@
-Welcome to the Twizzar Wiki!
+# Welcome to the ViTest Wiki
 
-To get started with Twizzar, check out our [Quickstart](./Quickstart) guide and the videos below.
+Important aspects of development will be briefly described here.
 
-->  **[Quickstart](./Quickstart)**
+## Product Vision
 
-## Introduction videos
+>Our tool covers all steps of test development and maintenance. The developer is better supported in each individual step than currently. We offer the developer a tool that helps them develop tests more easily, efficiently, and with high quality, which will also remain maintainable in the long term.
 
-### Installation and Quickstart
-In this video we would like to give you a quickstart with Twizzar. From the installation to the first unit test.
+## Product Strategy
 
-<a href="https://www.youtube.com/watch?v=1cofloA_DoM">
-<img src="https://user-images.githubusercontent.com/1138232/224724298-3d967752-45cb-4007-9021-88ff01281bf3.jpg" width="500" >
-</a>
+### Current Product Strategy
 
-To use Twizzar, you need the Visual Studio Extension and two NuGet packages, which must be installed in your unit test projects.
-- Download the Extension from the Visual Studio Marketplace: https://twizzar.com/vs-addin
-- The NuGet packages are available at: https://twizzar.com/nuget
+>"We want to become the market leader in the field of C# .NET xUnit Testing Tools - focused on Visual Studio extensions.
+Later also for other tools (Rider, Eclipse) and programming languages (e.g., other .NET languages, Java)."
 
-### Arrange and Act
-In this video we would like to give you a brief introduction to the Twizzar testing toolkit. In particular, we will look at the test setup and the Arrange section.
+### Customer Needs
 
-<a href="https://www.youtube.com/watch?v=7DsTS2PLP3w">
-<img src="https://user-images.githubusercontent.com/1138232/224724951-b8dce555-f86f-4162-b997-f9dc1071d67d.jpg" width="500" >
-</a>
+- Time savings
+- Minimize effort for recurring tasks
+- High maintainability of tests
+- Support so that the developer can focus on the component to be tested
+- Easy operation
+- The steps taken away from the developer are transparent and can be manually adjusted
 
-## More links
-- Twizzar Website [https://www.twizzar.com/](https://www.twizzar.com/).
-- Visual Studio Marketplace: https://twizzar.com/vs-addin
-- NuGet packages: https://twizzar.com/nuget
+## UML Diagrams
+
+In the ViTest project, we try to represent as many architecture diagrams as possible with UML diagrams. These are located directly in the Git repo and were created with PlantUML (https://plantuml.com/en/) and Visual Studio Code.
+
+ViTest\Documentation\viTestArchitecture
