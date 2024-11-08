@@ -56,7 +56,7 @@ This page describes how to work in our git branching and review process.
 
 <img src="./attachments/AVOID-f81a8b93-12a7-4e78-9173-829e1c2c779d.svg" width="90"> using more than 30 characters for the `TaskName`
 
-<img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> use the abbreviation of the owner in lower case for the `owner`
+<img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> use the abbreviation of the owner in lower case for the `owner`  
 <img src="./attachments/EXAMPLE-831ee2f8-2762-4b46-83b8-33f5406f0c9e.svg" width="90"> tb for Tobias Bollinger
 
 <img src="./attachments/ALWAYS-2baee59d-42b6-404a-87a7-d649cb52963b.svg" width="90"> link the task to the created branch
